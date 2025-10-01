@@ -24,5 +24,9 @@ schema je zde:
   <img alt="schema nahled" src="https://github.com/user-attachments/assets/6e7a6f8b-ab5e-4dc7-9d6e-3421a4bf38d0" width="800">
 </a>
 
+- schema hodin v PDF
 [Schematic_hodiny-esp32-v2.0-s3-n16-r8_2025-09-30.pdf](https://github.com/user-attachments/files/22632719/Schematic_hodiny-esp32-v2.0-s3-n16-r8_2025-09-30.pdf)
+
+
+[DOMU](https://github.com/esp32pcb/hodiny_v2/wiki)
 
