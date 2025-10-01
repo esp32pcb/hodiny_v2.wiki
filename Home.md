@@ -12,6 +12,7 @@ Rozmerove i funkcne je projekt stejny jako [prvni verze hodin](https://github.co
 Je přidán ještě USB konektor pripojeny primo na vstup ESP32-S3 (treba pro debuging) a výstup s tranzistorem pro piezo nebo spousteni vystupu kde nestaci piny kontroleru. je pridan krystal 32.768kHz pro lepsi presnost hodin kdyz jedou bez internetu.
 
 
+
 ## Funkce
 - webove rozhrani pro nastavovani hodin.
 - nastaveni wifi pomoci mobilni aplikace ESPTOUCH SMARTCONFIG. funguje take [ESP CONFIG](https://play.google.com/store/apps/details?id=com.techbot.smart_config)
