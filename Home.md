@@ -5,7 +5,7 @@
 </picture>
 
 # HODINY NA MATICOVEM DISPLEJI RIZENE SNTP Z INTERNETU VERZE 2
-## hodiny na led displeji 32x8 s max7219
+## hodiny na led displeji 32x8 s max7219 a ESP32-S3
 
 Druha verze otevreneho projektu **Hodiny**, tentokrat postavena na mikrokontroleru **ESP32-S3 N16/R8** čímž se zvětšila jak FLASH na 16MB tak PS-RAM na 8 MB.
 Rozmerove i funkcne je projekt stejny jako [prvni verze hodin](https://github.com/esp32pcb/hodiny) (ESP32-WROOM), meni se pouze pouzity modul a chip.
