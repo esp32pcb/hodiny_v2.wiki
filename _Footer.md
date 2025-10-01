@@ -2,3 +2,5 @@
 Marcel Juchelka
 esp32hodiny@gmail.com
 tel.: +420 733 255 252
+
+[DOMU](https://github.com/esp32pcb/hodiny_v2/wiki)
