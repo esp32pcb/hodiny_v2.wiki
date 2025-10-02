@@ -15,7 +15,8 @@ Je přidán ještě USB konektor pripojeny primo na vstup ESP32-S3 (treba pro de
 
 ## Funkce
 - webove rozhrani pro nastavovani hodin.
-- nastaveni wifi pomoci mobilni aplikace ESPTOUCH SMARTCONFIG. funguje take [ESP CONFIG](https://play.google.com/store/apps/details?id=com.techbot.smart_config)
+- cesky a slovensky kalendar
+- nastaveni wifi pomoci mobilni aplikace [ESP CONFIG](https://play.google.com/store/apps/details?id=com.techbot.smart_config)
 - upgrade firmware pres OTA
 - nastaveni intensity displeje podle okolniho svetla ( na to je tam ta ledka )
 - cas je rizeny z SNTP
@@ -25,7 +26,7 @@ Je přidán ještě USB konektor pripojeny primo na vstup ESP32-S3 (treba pro de
 
 ## Hardware
 - ESP32-S3 (N16/R8)  
-- LED displej matice  
+- LED displej matice 8x32 s max7219
 - dioda pro mereni okolniho svetla  
 - (volitelne) senzor **HDC1080** na I2C sbernici  
 - přidán výstup pro ovládání pieza (počítá se s budíkem)
@@ -35,7 +36,7 @@ Je přidán ještě USB konektor pripojeny primo na vstup ESP32-S3 (treba pro de
   Pokud si nastavite mobilni hotspot s temito parametry tak se hodiny pripoji a zacnou ukazovat cas, datum a svatky.
 
   ## nastaveni wifi
-- wifi se nastavuje pomoci aplikace ESPTOUCH SMARTCONFIG, ktera je jak pro android a tak pro iphone
+- wifi se nastavuje pomoci aplikace [ESP CONFIG](https://play.google.com/store/apps/details?id=com.techbot.smart_config), ktera je jak pro android a tak pro iphone
 - pripojite se mobilem na 2,4 Gb sit na ktere budou pripojeny take vase hodiny. Musi byt 2.4 Gb! 5Gb ESP neumi!
 
 - Neni li v okoli znama wifi sit zustanou hodiny tmave a svítí led v pravém horním rohu. Pozdejsi verze uz maji napis "wifi?"
