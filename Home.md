@@ -26,7 +26,7 @@ Je přidán ještě USB konektor pripojeny primo na vstup ESP32-S3 (treba pro de
 ## Co pripravuji
 - eventy - moznost si u kazdeho dne nastavit napr. narozeniny rodinnych prislusniku
 - budik na piezo (jeste se uvidi)
-- pokud mate nejaky napad tak sem s nim. Dole je email nebo issue
+- pokud mate nejaky napad tak sem s nim. Dole je email.
 
 ## Hardware
 - ESP32-S3 (N16/R8)  
