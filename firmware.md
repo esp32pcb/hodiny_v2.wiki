@@ -4,3 +4,7 @@
 * web: informace o systemu, nastaveni hodin (zatim intenzita displeje) browser (editace souboru)
 * ceske a slovenske svatky
 * fix resetovani hodin neni li hdc1080 senzor
+
+28.9.2025 
+> V1.53
+* uvodni firmware kterz se [naflashuje](https://fota.vipro.cz/flash_full_fw_S3.html) pri reinstalaci hodin
