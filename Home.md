@@ -55,6 +55,7 @@ Tlacitko SW1 držte déle než 5s a aktualizace se spustí.
 - muzete si prochazet nastaveni (casem se budou pridavat funkce)
 - naleznete tam take browser, kdo to umi muze si editovat webove stranky, napr menit barvy atd.
 - pokud cokoliv zkazite tak si muzete znovu upgradovat firmware pomoci SW1 a stranky se obnovi do puvodniho stavu.
+- pokud si chcete hodiny pouzivat bez meho SW a zkouset si sve programy muzete obnovit muj SW na [teto strance](https://fota.vipro.cz/flash_full_fw_S3.html)
 
 ## videa k montazi stavebnice
 - [youtube](https://www.youtube.com/playlist?list=PLUCHvT3VSIT987yWkEl5MOtACA3Mv07NT)
