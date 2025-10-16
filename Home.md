@@ -22,7 +22,11 @@ Je přidán ještě USB konektor pripojeny primo na vstup ESP32-S3 (treba pro de
 - cas je rizeny z SNTP
 - datum a kdo ma svatek co 1 minutu
 - pokud je pridan [senzor HDC1080](https://github.com/esp32pcb/hodiny/blob/main/senzorHDC1080_1.jpg) na I2C sbernici tak zobrazuje take teplotu a vlhkost
-- stopky - [časomíra](https://youtu.be/6PLG5gm5gp4) 0-99s po milisekundách  
+- stopky - [časomíra](https://youtu.be/6PLG5gm5gp4) 0-99s po milisekundách
+## Co pripravuji
+- eventy - moznost si u kazdeho dne nastavit napr. narozeniny rodinnych prislusniku
+- budik na piezo (jeste se uvidi)
+- pokud mate nejaky napad tak sem s nim. Dole je email nebo issue
 
 ## Hardware
 - ESP32-S3 (N16/R8)  
