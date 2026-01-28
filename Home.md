@@ -32,8 +32,9 @@ Je přidán ještě USB konektor pripojeny primo na vstup ESP32-S3 (treba pro de
 - ESP32-S3 (N16/R8)  
 - LED displej matice 8x32 s max7219
 - dioda pro mereni okolniho svetla  
-- (volitelne) senzor **HDC1080** na I2C sbernici  
+- (volitelne) senzor **HDC1080** na I2C sběrnici. Koupíte u mne :-)
 - přidán výstup pro ovládání pieza (počítá se s budíkem)
+- cely set muazete koupit v [Hadexu](https://www.hadex.cz/m304-stavebnice-hodiny-s-esp32-s3-a-max7219---verze2/).
 
   ## wifi
 - po spusteni hodin poprve je wifi prednastavena na SSID "IOT" a password "12345678".
