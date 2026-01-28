@@ -1,4 +1,6 @@
 # aktualizace firmware
+28.1.2026
+
 1.10.2025 
 > V1.54
 * web: informace o systemu, nastaveni hodin (zatim intenzita displeje) browser (editace souboru)
@@ -7,4 +9,4 @@
 
 28.9.2025 
 > V1.53
-* uvodni firmware kterz se [naflashuje](https://fota.vipro.cz/flash_full_fw_S3.html) pri reinstalaci hodin
+* uvodni firmware ktery se [naflashuje](https://esphodiny.eu/flash_full_fw_S3.html) pri reinstalaci hodin
