@@ -1,5 +1,13 @@
 # aktualizace firmware
 28.1.2026
+> V1.56
+
+POKUD VAM HODINY PRESTALY UKAZOVAT SVATKY TAK JE POTREBA STAHNOUT A PREFLESHOVAT FIRMWARE.
+Presli jsme pod jinou domenu pro OTA upgrade. Novy FW si nahrajete pohodlne z [webu](https://esphodiny.eu/flash_full_fw_S3.html) pres usb kabel.
+[Videonavod](https://youtu.be/ImiZ511ttPk?si=vt9EFZoz0ACNiSPn) je stejny jako u hodin verze 1.
+* prechod pod jinou domenu u OTA a [flashovani cisteho FW](https://esphodiny.eu/flash_full_fw_S3.html). 
+* predelan i2c a HDC10870 driver Ted se da pripojit a odpojit senzor za provozu.
+
 
 1.10.2025 
 > V1.54
