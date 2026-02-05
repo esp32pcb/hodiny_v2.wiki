@@ -1,7 +1,8 @@
 # aktualizace firmware
 28.1.2026
 > V1.56
-
+Stahnete si novy FW pomocí tlačítka SW1 drzet 5s.
+ele
 POKUD VAM HODINY PRESTALY UKAZOVAT SVATKY TAK JE POTREBA STAHNOUT A PREFLESHOVAT FIRMWARE.
 Presli jsme pod jinou domenu pro OTA upgrade. Novy FW si nahrajete pohodlne z [webu](https://esphodiny.eu/flash_full_fw_S3.html) pres usb kabel.
 [Videonavod](https://youtu.be/ImiZ511ttPk?si=vt9EFZoz0ACNiSPn) je stejny jako u hodin verze 1. Nezpomente si hned stahnout novy FW prez OTA pomoci tlacitka SW1.
