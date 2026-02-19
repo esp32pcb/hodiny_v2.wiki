@@ -1,4 +1,21 @@
 # aktualizace firmware
+19.2.2026
+- V1.57
+Firmware obsahuje webovou Spravu eventu, kde lze jednoduse pridavat a mazat udalosti (napr. narozeniny, vyroci, pripominky) pro konkretni datum.
+Eventy se ukladaji lokalne do events.json ve SPIFFS a po ulozeni se okamzite projevi ve webovem seznamu i v chovani hodin.
+
+Jak to funguje:
+
+v menu otevres stranku eventy
+vyberes datum a zadas text (do 50 znaku)
+po ulozeni se event zapise do SPIFFS a zobrazi se v seznamu
+event lze kdykoli smazat tlacitkem Smazat
+Jak se eventy projevuji na hodinach:
+
+hodiny pravidelne nacitaji eventy pro aktualni den
+pri zobrazovani data se podle interni logiky strida standardni svatek a text eventu
+pokud pro dany den event neexistuje, zobrazi se bezny rezim (svatek/datum)
+
 28.1.2026
 > V1.56
 Stahnete si novy FW pomocí tlačítka SW1 drzet 5s.
