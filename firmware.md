@@ -1,6 +1,6 @@
 # aktualizace firmware
 19.2.2026
-- V1.57
+> V1.57
 Firmware obsahuje webovou Spravu eventu, kde lze jednoduse pridavat a mazat udalosti (napr. narozeniny, vyroci, pripominky) pro konkretni datum.
 Eventy se ukladaji lokalne do events.json ve SPIFFS a po ulozeni se okamzite projevi ve webovem seznamu i v chovani hodin.
 
