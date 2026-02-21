@@ -1,4 +1,5 @@
 # aktualizace firmware
+
 22.2.2026
 >1.58 - hlavni novinky
 
