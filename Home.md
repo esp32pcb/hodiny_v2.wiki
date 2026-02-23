@@ -51,7 +51,18 @@ Je přidán ještě USB konektor pripojeny primo na vstup ESP32-S3 (treba pro de
 
   ## aktualizace firmware
 Po připojení na WiFi si zkuste aktualizovat firmware.
-Tlacitko SW1 držte déle než 5s a aktualizace se spustí.
+
+## Aktualizace firmware (OTA)
+
+Hodiny je možné aktualizovat přímo přes WiFi.
+
+Postup:
+1. Hodiny musí být připojené k internetu
+2. Podržte tlačítko SW1 přibližně 5 sekund
+3. Na displeji se zobrazí průběh aktualizace
+4. Po dokončení se hodiny samy restartují
+
+Není potřeba připojovat USB kabel ani nic nahrávat z počítače.
 
 ## jak se dostat na webove rozhrani hodin
 - po restartu hodin se na displeji ukaze IP adresa kde naleznete webove stranky hodin. napr. IP: 192.168.1.23.
