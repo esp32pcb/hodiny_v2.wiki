@@ -26,7 +26,7 @@ Je přidán ještě USB konektor pripojeny primo na vstup ESP32-S3 (treba pro de
 - stopky - [časomíra](https://youtu.be/6PLG5gm5gp4) 0-99s po milisekundách
 ## Co pripravuji
 - budik na piezo (jeste se uvidi)
-- pokud mate nejaky napad tak sem s nim. Dole je email.
+- pokud mate nejaky napad tak sem s nim. Dole je email. Nebo na [Facebooku](https://facebook.com/ceskechytrehodiny)
 
 ## Hardware
 - ESP32-S3 (N16/R8)  
