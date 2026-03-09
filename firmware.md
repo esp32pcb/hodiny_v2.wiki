@@ -1,4 +1,12 @@
 # aktualizace firmware
+9.3.2026
+>1.59
+Co je nove:
+- plny budik s pohodlnym webovym nastavenim,
+- composer vlastnich melodii,
+- plynulejsi a lepe vyladeny zvuk,
+- hodinove pipnuti i test tonu maji stejnou globalni hlasitost jako budik.
+
 
 22.2.2026
 >1.58 - hlavni novinky
