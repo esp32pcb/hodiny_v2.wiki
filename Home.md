@@ -14,9 +14,10 @@ Je přidán ještě USB konektor pripojeny primo na vstup ESP32-S3 (treba pro de
 
 
 ## Funkce
-- webove rozhrani pro nastavovani hodin.
+- webove rozhrani pro nastavovani hodin, budiku, wifi.
 - cesky a slovensky kalendar
 - eventy - moznost si u kazdeho dne nastavit napr. narozeniny rodinnych prislusniku
+- budik prez piezo, composer na tvorbu vlastnich melodii ([piezo](https://youtu.be/Sh12l6RSNMs) musi byt pasivni)
 - nastaveni wifi pomoci mobilni aplikace [ESP CONFIG](https://play.google.com/store/apps/details?id=com.techbot.smart_config)
 - upgrade firmware pres OTA
 - nastaveni intensity displeje podle okolniho svetla ( na to je tam ta ledka )
@@ -25,7 +26,7 @@ Je přidán ještě USB konektor pripojeny primo na vstup ESP32-S3 (treba pro de
 - pokud je pridan [senzor HDC1080](https://github.com/esp32pcb/hodiny/blob/main/senzorHDC1080_1.jpg) na I2C sbernici tak zobrazuje take teplotu a vlhkost
 - stopky - [časomíra](https://youtu.be/6PLG5gm5gp4) 0-99s po milisekundách
 ## Co pripravuji
-- budik na piezo (jeste se uvidi)
+- minutka na vareni
 - pokud mate nejaky napad tak sem s nim. Dole je email. Nebo na [Facebooku](https://facebook.com/ceskechytrehodiny)
 
 ## Hardware
